@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Awareness Training</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎣 Phishing Awareness Training</h1>
+    <p>Learn how to recognize phishing attacks and protect yourself online!</p>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>🚨 What is Phishing?</h2>
+      <p>
+        Phishing is a type of cyber attack where attackers try to trick you into 
+        revealing sensitive information (like passwords, credit card details, or OTPs)
+        by pretending to be a trusted entity via emails, fake websites, or messages.
+      </p>
+    </section>
+
+    <section id="recognize">
+      <h2>🔍 How to Recognize Phishing Emails & Websites</h2>
+      <ul>
+        <li>Check the <b>sender’s email</b> – fake ones often have spelling mistakes.</li>
+        <li>Look for <b>urgent or threatening language</b> (“Your account will be closed!”).</li>
+        <li>Hover over <b>links</b> – they often lead to suspicious domains.</li>
+        <li>Check for <b>HTTPS & padlock</b> in the browser before entering details.</li>
+      </ul>
+    </section>
+
+    <section id="tactics">
+      <h2>🎭 Social Engineering Tactics</h2>
+      <p>Attackers use psychological tricks to make you act quickly:</p>
+      <ul>
+        <li>Fear – "Your account has been hacked!"</li>
+        <li>Greed – "You won a lottery, click here!"</li>
+        <li>Curiosity – "Check out this shocking news!"</li>
+      </ul>
+    </section>
+
+    <section id="best-practices">
+      <h2>✅ Best Practices to Stay Safe</h2>
+      <ul>
+        <li>Never click suspicious links or attachments.</li>
+        <li>Enable two-factor authentication (2FA).</li>
+        <li>Verify the website URL before logging in.</li>
+        <li>Report phishing attempts to your IT/security team.</li>
+      </ul>
+    </section>
+
+    <section id="quiz">
+      <h2>📝 Quick Quiz</h2>
+      <p>Test your phishing awareness!</p>
+      
+      <div class="question">
+        <p>1. You receive an email from "bankofamerica-support@gmail.com" asking to verify your account. Legit or Phishing?</p>
+        <button onclick="checkAnswer(1, 'phishing')">Phishing</button>
+        <button onclick="checkAnswer(1, 'legit')">Legit</button>
+        <p id="answer1"></p>
+      </div>
+
+      <div class="question">
+        <p>2. You see a website "https://secure-paypal.com.verify-login.net". Safe to login?</p>
+        <button onclick="checkAnswer(2, 'phishing')">Phishing</button>
+        <button onclick="checkAnswer(2, 'legit')">Legit</button>
+        <p id="answer2"></p>
+      </div>
+
+      <div class="question">
+        <p>3. Your company IT team sends an official email from "it-support@company.com" with MFA setup instructions. Safe?</p>
+        <button onclick="checkAnswer(3, 'phishing')">Phishing</button>
+        <button onclick="checkAnswer(3, 'legit')">Legit</button>
+        <p id="answer3"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>💡 Stay alert, stay safe! | Created for Cyber Security Training</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
